@@ -1,0 +1,41 @@
+body{
+    font-family: Arial;
+    text-align: center;
+    background: #0f172a;
+    color: white;
+}
+
+h1{
+    margin-top:20px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:50px;
+}
+
+.box{
+    background:#1e293b;
+    padding:30px;
+    border-radius:10px;
+    width:250px;
+}
+
+#clock,#stopwatch{
+    font-size:35px;
+    margin:20px 0;
+}
+
+button{
+    padding:10px 15px;
+    margin:5px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#38bdf8;
+}
